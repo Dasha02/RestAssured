@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.store.PetApiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-15T09:47:46" hostname="MacBook-Pro--Daria.local" time="4.188">
+  <properties/>
+  <testcase name="testUpdatePet()" classname="org.example.store.PetApiTest" time="2.001"/>
+  <testcase name="testDeletePet()" classname="org.example.store.PetApiTest" time="1.448"/>
+  <testcase name="testCreatePet()" classname="org.example.store.PetApiTest" time="0.736"/>
+  <system-out><![CDATA[
+Питомец создан со статусом 'available'
+Ответ после обновления:
+{
+    "id": 666645,
+    "category": {
+        "id": 1,
+        "name": "dogs"
+    },
+    "name": "Rex the Champion",
+    "photoUrls": [
+        "string"
+    ],
+    "tags": [
+        {
+            "id": 0,
+            "name": "updated"
+        }
+    ],
+    "status": "sold"
+}
+Проверка через GET — изменения сохранены:
+{
+    "id": 666645,
+    "category": {
+        "id": 1,
+        "name": "dogs"
+    },
+    "name": "Rex the Champion",
+    "photoUrls": [
+        "string"
+    ],
+    "tags": [
+        {
+            "id": 0,
+            "name": "updated"
+        }
+    ],
+    "status": "sold"
+}
+Результат удаления:
+
+Попытка получить удалённого питомца — ожидаем 404:
+{
+    "code": 1,
+    "type": "error",
+    "message": "Pet not found"
+}
+Питомец успешно создан:
+{
+    "id": 999888,
+    "category": {
+        "id": 1,
+        "name": "dogs"
+    },
+    "name": "Buddy",
+    "photoUrls": [
+        
+    ],
+    "tags": [
+        {
+            "id": 0,
+            "name": "pet-tag"
+        }
+    ],
+    "status": "available"
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
